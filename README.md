@@ -2,6 +2,17 @@
 
 Recently I consolidated $400M+ in transactions across an ERP, CRM, website, and payments processor into a single data platform I built and maintain. By starting with the business process as the foundational unit, I design data models that serve as the backbone for reporting, artificial intelligence, and custom software applications.
 
+```mermaid
+flowchart LR
+  ERP[ERP] --> DP[(Unified Data Platform)]
+  CRM[CRM] --> DP
+  WEB[Website] --> DP
+  PAY[Payments] --> DP
+  DP --> REP[Reporting]
+  DP --> AI[AI / ML]
+  DP --> APP[Custom Apps]
+```
+
 Most of my effort goes into what's behind the dashboard: idempotent pipelines so nothing double-counts, reconciliation tests that catch discrepancies before they reach a report, and query optimization from fine-tuned SQL to Next.js server components. Powered by agentic tooling (Claude Code) and self-hosted stacks on AWS (Metabase, Dagster, dbt), I save companies money with open-source tools instead of SaaS.
 
 Before engineering, I taught English literature at UCLA, where my love of close reading came in handy when I took up coding. Outside of work, you can find me reading, writing, cooking, running or swimming.
